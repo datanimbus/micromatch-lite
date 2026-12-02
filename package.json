@@ -1,0 +1,38 @@
+{
+	"name": "@datanimbus/micromatch-lite",
+	"version": "1.0.0",
+	"description": "The main micromatch(list, patterns, options) function of micromatch 4.0.8, copied unchanged, without the braces dependency",
+	"main": "index.js",
+	"files": [
+		"index.js",
+		"LICENSE",
+		"README.md"
+	],
+	"scripts": {
+		"test": "node --test"
+	},
+	"keywords": [
+		"glob",
+		"match",
+		"micromatch",
+		"picomatch"
+	],
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/datanimbus/micromatch-lite.git"
+	},
+	"homepage": "https://github.com/datanimbus/micromatch-lite#readme",
+	"bugs": {
+		"url": "https://github.com/datanimbus/micromatch-lite/issues"
+	},
+	"engines": {
+		"node": ">=12"
+	},
+	"dependencies": {
+		"picomatch": "^4.0.7"
+	},
+	"publishConfig": {
+		"access": "public"
+	}
+}
