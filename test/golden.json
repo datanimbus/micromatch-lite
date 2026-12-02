@@ -26,80 +26,8 @@
 			"/"
 		],
 		"patterns": "/api/**",
-		"options": null,
-		"expected": {
-			"ok": true,
-			"v": [
-				"/api/a",
-				"/api/b",
-				"/api/a/b/c"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "/api/**",
 		"options": {
-			"matchBase": true
-		},
-		"expected": {
-			"ok": true,
-			"v": []
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "/api/**",
-		"options": {
-			"failglob": true
+			"windows": false
 		},
 		"expected": {
 			"ok": true,
@@ -138,7 +66,8 @@
 		],
 		"patterns": "/api/**",
 		"options": {
-			"strictBrackets": false
+			"nobrace": true,
+			"windows": false
 		},
 		"expected": {
 			"ok": true,
@@ -177,123 +106,8 @@
 		],
 		"patterns": "/api/*",
 		"options": {
-			"dot": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/api/a",
-				"/api/b",
-				"/api/.dot"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "/api/*",
-		"options": {
-			"ignore": [
-				"**/a"
-			]
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/api/b"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "/api/*",
-		"options": {
-			"windows": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/api/a",
-				"/api/b"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "/api/*",
-		"options": {
-			"literalBrackets": true
+			"nonull": true,
+			"windows": false
 		},
 		"expected": {
 			"ok": true,
@@ -331,7 +145,8 @@
 		],
 		"patterns": "/dms",
 		"options": {
-			"basename": true
+			"nocase": true,
+			"windows": false
 		},
 		"expected": {
 			"ok": true,
@@ -368,123 +183,13 @@
 		],
 		"patterns": "/dms",
 		"options": {
-			"nullglob": true
+			"posix": true,
+			"windows": false
 		},
 		"expected": {
 			"ok": true,
 			"v": [
 				"/dms"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "/dms",
-		"options": {
-			"noext": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/dms"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "/dms/**",
-		"options": {},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/dms",
-				"/dms/files/x.pdf"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "/dms/**",
-		"options": {
-			"contains": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/dms",
-				"/dms/files/x.pdf"
 			]
 		}
 	},
@@ -517,45 +222,8 @@
 		"patterns": "/dms/**",
 		"options": {
 			"nonull": true,
-			"unescape": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/dms",
-				"/dms/files/x.pdf"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "/dms/**",
-		"options": {
-			"posix": true
+			"unescape": true,
+			"windows": false
 		},
 		"expected": {
 			"ok": true,
@@ -593,7 +261,8 @@
 		],
 		"patterns": "/{api,dms}/**",
 		"options": {
-			"nocase": true
+			"contains": true,
+			"windows": false
 		},
 		"expected": {
 			"ok": true,
@@ -603,448 +272,6 @@
 				"/api/a/b/c",
 				"/dms",
 				"/dms/files/x.pdf",
-				"/Api/Case"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "/{api,dms}/**",
-		"options": {
-			"nonull": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/api/a",
-				"/api/b",
-				"/api/a/b/c",
-				"/dms",
-				"/dms/files/x.pdf"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "/{api,dms}/**",
-		"options": {
-			"nobrace": true
-		},
-		"expected": {
-			"ok": true,
-			"v": []
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "/{a,b,c}",
-		"options": null,
-		"expected": {
-			"ok": true,
-			"v": []
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "/{a,b,c}",
-		"options": {
-			"matchBase": true
-		},
-		"expected": {
-			"ok": true,
-			"v": []
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "/{a,b,c}",
-		"options": {
-			"failglob": true
-		},
-		"expected": {
-			"ok": false,
-			"err": "No matches found for \"/{a,b,c}\""
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "/{a,b,c}",
-		"options": {
-			"strictBrackets": false
-		},
-		"expected": {
-			"ok": true,
-			"v": []
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "/api/{a,b}",
-		"options": {
-			"dot": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/api/a",
-				"/api/b"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "/api/{a,b}",
-		"options": {
-			"ignore": [
-				"**/a"
-			]
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/api/b"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "/api/{a,b}",
-		"options": {
-			"windows": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/api/a",
-				"/api/b"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "/api/{a,b}",
-		"options": {
-			"literalBrackets": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/api/a",
-				"/api/b"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "/{api,deals/api}/**",
-		"options": {
-			"basename": true
-		},
-		"expected": {
-			"ok": true,
-			"v": []
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "/{api,deals/api}/**",
-		"options": {
-			"nullglob": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/api/a",
-				"/api/b",
-				"/api/a/b/c",
 				"/deals/api/list"
 			]
 		}
@@ -1075,9 +302,156 @@
 			"./",
 			"/"
 		],
+		"patterns": "/{a,b,c}",
+		"options": {
+			"windows": false
+		},
+		"expected": {
+			"ok": true,
+			"v": []
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/{a,b,c}",
+		"options": {
+			"noext": true,
+			"windows": false
+		},
+		"expected": {
+			"ok": true,
+			"v": []
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/api/{a,b}",
+		"options": {
+			"nullglob": true,
+			"windows": false
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a",
+				"/api/b"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
 		"patterns": "/{api,deals/api}/**",
 		"options": {
-			"noext": true
+			"basename": true,
+			"windows": false
+		},
+		"expected": {
+			"ok": true,
+			"v": []
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/{api,deals/api}/**",
+		"options": {
+			"literalBrackets": true,
+			"windows": false
 		},
 		"expected": {
 			"ok": true,
@@ -1116,130 +490,8 @@
 			"/"
 		],
 		"patterns": "**/*.js",
-		"options": {},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/a.js",
-				"/b/c.js",
-				"src/x.js",
-				"src/deep/y.js",
-				"/x/foo.min.js"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "**/*.js",
 		"options": {
-			"contains": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/a.js",
-				"/b/c.js",
-				"src/x.js",
-				"src/deep/y.js",
-				"/x/foo.min.js"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "**/*.js",
-		"options": {
-			"nonull": true,
-			"unescape": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/a.js",
-				"/b/c.js",
-				"src/x.js",
-				"src/deep/y.js",
-				"/x/foo.min.js"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "**/*.js",
-		"options": {
-			"posix": true
+			"windows": true
 		},
 		"expected": {
 			"ok": true,
@@ -1280,430 +532,10 @@
 		],
 		"patterns": "*.js",
 		"options": {
-			"nocase": true
-		},
-		"expected": {
-			"ok": true,
-			"v": []
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "*.js",
-		"options": {
-			"nonull": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"*.js"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "*.js",
-		"options": {
-			"nobrace": true
-		},
-		"expected": {
-			"ok": true,
-			"v": []
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "**/*.{js,ts}",
-		"options": null,
-		"expected": {
-			"ok": true,
-			"v": [
-				"/a.js",
-				"/a.ts",
-				"/b/c.js",
-				"src/x.js",
-				"src/deep/y.js",
-				"/x/foo.min.js"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "**/*.{js,ts}",
-		"options": {
-			"matchBase": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/a.js",
-				"/a.ts",
-				"/b/c.js",
-				"src/x.js",
-				"src/deep/y.js",
-				"/x/foo.min.js"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "**/*.{js,ts}",
-		"options": {
-			"failglob": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/a.js",
-				"/a.ts",
-				"/b/c.js",
-				"src/x.js",
-				"src/deep/y.js",
-				"/x/foo.min.js"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "**/*.{js,ts}",
-		"options": {
-			"strictBrackets": false
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/a.js",
-				"/a.ts",
-				"/b/c.js",
-				"src/x.js",
-				"src/deep/y.js",
-				"/x/foo.min.js"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "/*.js",
-		"options": {
-			"dot": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/a.js"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "/*.js",
-		"options": {
 			"ignore": [
 				"**/a"
-			]
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/a.js"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "/*.js",
-		"options": {
-			"windows": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/a.js"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "/*.js",
-		"options": {
-			"literalBrackets": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/a.js"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "src/**",
-		"options": {
-			"basename": true
+			],
+			"windows": false
 		},
 		"expected": {
 			"ok": true,
@@ -1736,90 +568,138 @@
 			"./",
 			"/"
 		],
+		"patterns": "**/*.{js,ts}",
+		"options": {
+			"dot": true,
+			"windows": false
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/a.js",
+				"/a.ts",
+				"/b/c.js",
+				"src/x.js",
+				"src/deep/y.js",
+				"/x/foo.min.js"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "**/*.{js,ts}",
+		"options": {
+			"strictBrackets": false,
+			"windows": false
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/a.js",
+				"/a.ts",
+				"/b/c.js",
+				"src/x.js",
+				"src/deep/y.js",
+				"/x/foo.min.js"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/*.js",
+		"options": {
+			"failglob": true,
+			"windows": false
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/a.js"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
 		"patterns": "src/**",
 		"options": {
-			"nullglob": true
+			"matchBase": true,
+			"windows": false
 		},
 		"expected": {
 			"ok": true,
-			"v": [
-				"src/x.js",
-				"src/deep/y.js"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "src/**",
-		"options": {
-			"noext": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"src/x.js",
-				"src/deep/y.js"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "src/**/*.js",
-		"options": {},
-		"expected": {
-			"ok": true,
-			"v": [
-				"src/x.js",
-				"src/deep/y.js"
-			]
+			"v": []
 		}
 	},
 	{
@@ -1850,7 +730,7 @@
 		],
 		"patterns": "src/**/*.js",
 		"options": {
-			"contains": true
+			"windows": false
 		},
 		"expected": {
 			"ok": true,
@@ -1888,46 +768,8 @@
 		],
 		"patterns": "src/**/*.js",
 		"options": {
-			"nonull": true,
-			"unescape": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"src/x.js",
-				"src/deep/y.js"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "src/**/*.js",
-		"options": {
-			"posix": true
+			"nobrace": true,
+			"windows": false
 		},
 		"expected": {
 			"ok": true,
@@ -1965,81 +807,8 @@
 		],
 		"patterns": "/api/**/c",
 		"options": {
-			"nocase": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/api/a/b/c"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "/api/**/c",
-		"options": {
-			"nonull": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/api/a/b/c"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "/api/**/c",
-		"options": {
-			"nobrace": true
+			"nonull": true,
+			"windows": false
 		},
 		"expected": {
 			"ok": true,
@@ -2075,78 +844,9 @@
 			"/"
 		],
 		"patterns": "/idm/*",
-		"options": null,
-		"expected": {
-			"ok": true,
-			"v": [
-				"/idm/login"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "/idm/*",
 		"options": {
-			"matchBase": true
-		},
-		"expected": {
-			"ok": true,
-			"v": []
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "/idm/*",
-		"options": {
-			"failglob": true
+			"nocase": true,
+			"windows": false
 		},
 		"expected": {
 			"ok": true,
@@ -2183,7 +883,8 @@
 		],
 		"patterns": "/idm/*",
 		"options": {
-			"strictBrackets": false
+			"posix": true,
+			"windows": false
 		},
 		"expected": {
 			"ok": true,
@@ -2219,411 +920,49 @@
 			"/"
 		],
 		"patterns": "/ui/**",
-		"options": {
-			"dot": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/ui",
-				"/ui/index.html"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "/ui/**",
-		"options": {
-			"ignore": [
-				"**/a"
-			]
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/ui",
-				"/ui/index.html"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "/ui/**",
-		"options": {
-			"windows": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/ui",
-				"/ui/index.html"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "/ui/**",
-		"options": {
-			"literalBrackets": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/ui",
-				"/ui/index.html"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "/**",
-		"options": {
-			"basename": true
-		},
-		"expected": {
-			"ok": true,
-			"v": []
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "/**",
-		"options": {
-			"nullglob": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/api/a",
-				"/api/b",
-				"/api/a/b/c",
-				"/dms",
-				"/dms/files/x.pdf",
-				"/deals/api/list",
-				"/idm/login",
-				"/ui",
-				"/ui/index.html",
-				"/Api/Case",
-				"/a.js",
-				"/a.ts",
-				"/b/c.js",
-				"/x/foo.min.js",
-				"/"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "/**",
-		"options": {
-			"noext": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/api/a",
-				"/api/b",
-				"/api/a/b/c",
-				"/dms",
-				"/dms/files/x.pdf",
-				"/deals/api/list",
-				"/idm/login",
-				"/ui",
-				"/ui/index.html",
-				"/Api/Case",
-				"/a.js",
-				"/a.ts",
-				"/b/c.js",
-				"/x/foo.min.js",
-				"/"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "**",
-		"options": {},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/api/a",
-				"/api/b",
-				"/api/a/b/c",
-				"/dms",
-				"/dms/files/x.pdf",
-				"/deals/api/list",
-				"/idm/login",
-				"/ui",
-				"/ui/index.html",
-				"/Api/Case",
-				"/a.js",
-				"/a.ts",
-				"/b/c.js",
-				"src/x.js",
-				"src/deep/y.js",
-				"README.md",
-				"/x/foo.min.js",
-				"a/b/c",
-				"/"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "**",
-		"options": {
-			"contains": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/api/a",
-				"/api/b",
-				"/api/a/b/c",
-				"/dms",
-				"/dms/files/x.pdf",
-				"/deals/api/list",
-				"/idm/login",
-				"/ui",
-				"/ui/index.html",
-				"/.hidden/x",
-				"/api/.dot",
-				"/Api/Case",
-				"/a.js",
-				"/a.ts",
-				"/b/c.js",
-				"src/x.js",
-				"src/deep/y.js",
-				"README.md",
-				"/x/foo.min.js",
-				"a/b/c",
-				"./",
-				"/"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "**",
 		"options": {
 			"nonull": true,
-			"unescape": true
+			"unescape": true,
+			"windows": false
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/ui",
+				"/ui/index.html"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/**",
+		"options": {
+			"contains": true,
+			"windows": false
 		},
 		"expected": {
 			"ok": true,
@@ -2637,15 +976,16 @@
 				"/idm/login",
 				"/ui",
 				"/ui/index.html",
+				"/.hidden/x",
+				"/api/.dot",
 				"/Api/Case",
 				"/a.js",
 				"/a.ts",
 				"/b/c.js",
 				"src/x.js",
 				"src/deep/y.js",
-				"README.md",
 				"/x/foo.min.js",
-				"a/b/c",
+				"./",
 				"/"
 			]
 		}
@@ -2678,7 +1018,7 @@
 		],
 		"patterns": "**",
 		"options": {
-			"posix": true
+			"windows": false
 		},
 		"expected": {
 			"ok": true,
@@ -2700,7 +1040,63 @@
 				"src/deep/y.js",
 				"README.md",
 				"/x/foo.min.js",
-				"a/b/c",
+				"a\\b\\c",
+				"/"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "**",
+		"options": {
+			"noext": true,
+			"windows": false
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a",
+				"/api/b",
+				"/api/a/b/c",
+				"/dms",
+				"/dms/files/x.pdf",
+				"/deals/api/list",
+				"/idm/login",
+				"/ui",
+				"/ui/index.html",
+				"/Api/Case",
+				"/a.js",
+				"/a.ts",
+				"/b/c.js",
+				"src/x.js",
+				"src/deep/y.js",
+				"README.md",
+				"/x/foo.min.js",
+				"a\\b\\c",
 				"/"
 			]
 		}
@@ -2733,88 +1129,14 @@
 		],
 		"patterns": "*",
 		"options": {
-			"nocase": true
+			"nullglob": true,
+			"windows": false
 		},
 		"expected": {
 			"ok": true,
 			"v": [
 				"README.md",
-				"/"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "*",
-		"options": {
-			"nonull": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"README.md",
-				"/"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "*",
-		"options": {
-			"nobrace": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"README.md",
+				"a\\b\\c",
 				"/"
 			]
 		}
@@ -2846,41 +1168,9 @@
 			"/"
 		],
 		"patterns": "",
-		"options": null,
-		"expected": {
-			"ok": false,
-			"err": "Expected pattern to be a non-empty string"
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "",
 		"options": {
-			"matchBase": true
+			"basename": true,
+			"windows": false
 		},
 		"expected": {
 			"ok": false,
@@ -2915,122 +1205,12 @@
 		],
 		"patterns": "",
 		"options": {
-			"failglob": true
+			"literalBrackets": true,
+			"windows": false
 		},
 		"expected": {
 			"ok": false,
 			"err": "Expected pattern to be a non-empty string"
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "",
-		"options": {
-			"strictBrackets": false
-		},
-		"expected": {
-			"ok": false,
-			"err": "Expected pattern to be a non-empty string"
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "./",
-		"options": {
-			"dot": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"./"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "./",
-		"options": {
-			"ignore": [
-				"**/a"
-			]
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"./"
-			]
 		}
 	},
 	{
@@ -3096,809 +1276,240 @@
 			"./",
 			"/"
 		],
-		"patterns": "./",
-		"options": {
-			"literalBrackets": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"./"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
 		"patterns": "/",
-		"options": {
-			"basename": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "/",
-		"options": {
-			"nullglob": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "/",
-		"options": {
-			"noext": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "!/api/**",
-		"options": {},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/dms",
-				"/dms/files/x.pdf",
-				"/deals/api/list",
-				"/idm/login",
-				"/ui",
-				"/ui/index.html",
-				"/.hidden/x",
-				"/api/.dot",
-				"/Api/Case",
-				"/a.js",
-				"/a.ts",
-				"/b/c.js",
-				"src/x.js",
-				"src/deep/y.js",
-				"README.md",
-				"/x/foo.min.js",
-				"a/b/c",
-				"./",
-				"/"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "!/api/**",
-		"options": {
-			"contains": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/dms",
-				"/dms/files/x.pdf",
-				"/deals/api/list",
-				"/idm/login",
-				"/ui",
-				"/ui/index.html",
-				"/.hidden/x",
-				"/api/.dot",
-				"/Api/Case",
-				"/a.js",
-				"/a.ts",
-				"/b/c.js",
-				"src/x.js",
-				"src/deep/y.js",
-				"README.md",
-				"/x/foo.min.js",
-				"a/b/c",
-				"./",
-				"/"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "!/api/**",
-		"options": {
-			"nonull": true,
-			"unescape": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/dms",
-				"/dms/files/x.pdf",
-				"/deals/api/list",
-				"/idm/login",
-				"/ui",
-				"/ui/index.html",
-				"/.hidden/x",
-				"/api/.dot",
-				"/Api/Case",
-				"/a.js",
-				"/a.ts",
-				"/b/c.js",
-				"src/x.js",
-				"src/deep/y.js",
-				"README.md",
-				"/x/foo.min.js",
-				"a/b/c",
-				"./",
-				"/"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "!/api/**",
-		"options": {
-			"posix": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/dms",
-				"/dms/files/x.pdf",
-				"/deals/api/list",
-				"/idm/login",
-				"/ui",
-				"/ui/index.html",
-				"/.hidden/x",
-				"/api/.dot",
-				"/Api/Case",
-				"/a.js",
-				"/a.ts",
-				"/b/c.js",
-				"src/x.js",
-				"src/deep/y.js",
-				"README.md",
-				"/x/foo.min.js",
-				"a/b/c",
-				"./",
-				"/"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "!/dms",
-		"options": {
-			"nocase": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/api/a",
-				"/api/b",
-				"/api/a/b/c",
-				"/dms/files/x.pdf",
-				"/deals/api/list",
-				"/idm/login",
-				"/ui",
-				"/ui/index.html",
-				"/.hidden/x",
-				"/api/.dot",
-				"/Api/Case",
-				"/a.js",
-				"/a.ts",
-				"/b/c.js",
-				"src/x.js",
-				"src/deep/y.js",
-				"README.md",
-				"/x/foo.min.js",
-				"a/b/c",
-				"./",
-				"/"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "!/dms",
-		"options": {
-			"nonull": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/api/a",
-				"/api/b",
-				"/api/a/b/c",
-				"/dms/files/x.pdf",
-				"/deals/api/list",
-				"/idm/login",
-				"/ui",
-				"/ui/index.html",
-				"/.hidden/x",
-				"/api/.dot",
-				"/Api/Case",
-				"/a.js",
-				"/a.ts",
-				"/b/c.js",
-				"src/x.js",
-				"src/deep/y.js",
-				"README.md",
-				"/x/foo.min.js",
-				"a/b/c",
-				"./",
-				"/"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "!/dms",
-		"options": {
-			"nobrace": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/api/a",
-				"/api/b",
-				"/api/a/b/c",
-				"/dms/files/x.pdf",
-				"/deals/api/list",
-				"/idm/login",
-				"/ui",
-				"/ui/index.html",
-				"/.hidden/x",
-				"/api/.dot",
-				"/Api/Case",
-				"/a.js",
-				"/a.ts",
-				"/b/c.js",
-				"src/x.js",
-				"src/deep/y.js",
-				"README.md",
-				"/x/foo.min.js",
-				"a/b/c",
-				"./",
-				"/"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "!**/*.js",
-		"options": null,
-		"expected": {
-			"ok": true,
-			"v": [
-				"/api/a",
-				"/api/b",
-				"/api/a/b/c",
-				"/dms",
-				"/dms/files/x.pdf",
-				"/deals/api/list",
-				"/idm/login",
-				"/ui",
-				"/ui/index.html",
-				"/.hidden/x",
-				"/api/.dot",
-				"/Api/Case",
-				"/a.ts",
-				"README.md",
-				"a/b/c",
-				"./",
-				"/"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "!**/*.js",
-		"options": {
-			"matchBase": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/api/a",
-				"/api/b",
-				"/api/a/b/c",
-				"/dms",
-				"/dms/files/x.pdf",
-				"/deals/api/list",
-				"/idm/login",
-				"/ui",
-				"/ui/index.html",
-				"/.hidden/x",
-				"/api/.dot",
-				"/Api/Case",
-				"/a.ts",
-				"README.md",
-				"a/b/c",
-				"./",
-				"/"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "!**/*.js",
-		"options": {
-			"failglob": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/api/a",
-				"/api/b",
-				"/api/a/b/c",
-				"/dms",
-				"/dms/files/x.pdf",
-				"/deals/api/list",
-				"/idm/login",
-				"/ui",
-				"/ui/index.html",
-				"/.hidden/x",
-				"/api/.dot",
-				"/Api/Case",
-				"/a.ts",
-				"README.md",
-				"a/b/c",
-				"./",
-				"/"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": "!**/*.js",
-		"options": {
-			"strictBrackets": false
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/api/a",
-				"/api/b",
-				"/api/a/b/c",
-				"/dms",
-				"/dms/files/x.pdf",
-				"/deals/api/list",
-				"/idm/login",
-				"/ui",
-				"/ui/index.html",
-				"/.hidden/x",
-				"/api/.dot",
-				"/Api/Case",
-				"/a.ts",
-				"README.md",
-				"a/b/c",
-				"./",
-				"/"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": [
-			"/api/**",
-			"!/api/b"
-		],
-		"options": {
-			"dot": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/api/a",
-				"/api/a/b/c",
-				"/api/.dot"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": [
-			"/api/**",
-			"!/api/b"
-		],
 		"options": {
 			"ignore": [
 				"**/a"
-			]
+			],
+			"windows": false
 		},
 		"expected": {
 			"ok": true,
 			"v": [
-				"/api/a/b/c"
+				"/"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "!/api/**",
+		"options": {
+			"dot": true,
+			"windows": false
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/dms",
+				"/dms/files/x.pdf",
+				"/deals/api/list",
+				"/idm/login",
+				"/ui",
+				"/ui/index.html",
+				"/.hidden/x",
+				"/Api/Case",
+				"/a.js",
+				"/a.ts",
+				"/b/c.js",
+				"src/x.js",
+				"src/deep/y.js",
+				"README.md",
+				"/x/foo.min.js",
+				"a\\b\\c",
+				"./",
+				"/"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "!/api/**",
+		"options": {
+			"strictBrackets": false,
+			"windows": false
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/dms",
+				"/dms/files/x.pdf",
+				"/deals/api/list",
+				"/idm/login",
+				"/ui",
+				"/ui/index.html",
+				"/.hidden/x",
+				"/api/.dot",
+				"/Api/Case",
+				"/a.js",
+				"/a.ts",
+				"/b/c.js",
+				"src/x.js",
+				"src/deep/y.js",
+				"README.md",
+				"/x/foo.min.js",
+				"a\\b\\c",
+				"./",
+				"/"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "!/dms",
+		"options": {
+			"failglob": true,
+			"windows": false
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a",
+				"/api/b",
+				"/api/a/b/c",
+				"/dms/files/x.pdf",
+				"/deals/api/list",
+				"/idm/login",
+				"/ui",
+				"/ui/index.html",
+				"/.hidden/x",
+				"/api/.dot",
+				"/Api/Case",
+				"/a.js",
+				"/a.ts",
+				"/b/c.js",
+				"src/x.js",
+				"src/deep/y.js",
+				"README.md",
+				"/x/foo.min.js",
+				"a\\b\\c",
+				"./",
+				"/"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "!**/*.js",
+		"options": {
+			"matchBase": true,
+			"windows": false
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a",
+				"/api/b",
+				"/api/a/b/c",
+				"/dms",
+				"/dms/files/x.pdf",
+				"/deals/api/list",
+				"/idm/login",
+				"/ui",
+				"/ui/index.html",
+				"/.hidden/x",
+				"/api/.dot",
+				"/Api/Case",
+				"/a.ts",
+				"README.md",
+				"a\\b\\c",
+				"./",
+				"/"
 			]
 		}
 	},
@@ -3933,7 +1544,7 @@
 			"!/api/b"
 		],
 		"options": {
-			"windows": true
+			"windows": false
 		},
 		"expected": {
 			"ok": true,
@@ -3974,7 +1585,8 @@
 			"!/api/b"
 		],
 		"options": {
-			"literalBrackets": true
+			"nobrace": true,
+			"windows": false
 		},
 		"expected": {
 			"ok": true,
@@ -4015,85 +1627,8 @@
 			"!/api/a/**"
 		],
 		"options": {
-			"basename": true
-		},
-		"expected": {
-			"ok": true,
-			"v": []
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": [
-			"/api/**",
-			"!/api/a/**"
-		],
-		"options": {
-			"nullglob": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/api/b"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": [
-			"/api/**",
-			"!/api/a/**"
-		],
-		"options": {
-			"noext": true
+			"nonull": true,
+			"windows": false
 		},
 		"expected": {
 			"ok": true,
@@ -4132,7 +1667,10 @@
 			"!/api/**",
 			"!/dms/**"
 		],
-		"options": {},
+		"options": {
+			"nocase": true,
+			"windows": false
+		},
 		"expected": {
 			"ok": true,
 			"v": [
@@ -4142,7 +1680,6 @@
 				"/ui/index.html",
 				"/.hidden/x",
 				"/api/.dot",
-				"/Api/Case",
 				"/a.js",
 				"/a.ts",
 				"/b/c.js",
@@ -4150,7 +1687,7 @@
 				"src/deep/y.js",
 				"README.md",
 				"/x/foo.min.js",
-				"a/b/c",
+				"a\\b\\c",
 				"./",
 				"/"
 			]
@@ -4187,7 +1724,8 @@
 			"!/dms/**"
 		],
 		"options": {
-			"contains": true
+			"posix": true,
+			"windows": false
 		},
 		"expected": {
 			"ok": true,
@@ -4206,7 +1744,7 @@
 				"src/deep/y.js",
 				"README.md",
 				"/x/foo.min.js",
-				"a/b/c",
+				"a\\b\\c",
 				"./",
 				"/"
 			]
@@ -4239,390 +1777,67 @@
 			"/"
 		],
 		"patterns": [
-			"!/api/**",
-			"!/dms/**"
+			"/api/**",
+			"/dms/**"
 		],
 		"options": {
 			"nonull": true,
-			"unescape": true
+			"unescape": true,
+			"windows": false
 		},
 		"expected": {
 			"ok": true,
 			"v": [
+				"/api/a",
+				"/api/b",
+				"/api/a/b/c",
+				"/dms",
+				"/dms/files/x.pdf"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": [
+			"/api/**",
+			"/dms/**",
+			"!/dms/files/**"
+		],
+		"options": {
+			"contains": true,
+			"windows": false
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a",
+				"/api/b",
+				"/api/a/b/c",
 				"/deals/api/list",
-				"/idm/login",
-				"/ui",
-				"/ui/index.html",
-				"/.hidden/x",
-				"/api/.dot",
-				"/Api/Case",
-				"/a.js",
-				"/a.ts",
-				"/b/c.js",
-				"src/x.js",
-				"src/deep/y.js",
-				"README.md",
-				"/x/foo.min.js",
-				"a/b/c",
-				"./",
-				"/"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": [
-			"!/api/**",
-			"!/dms/**"
-		],
-		"options": {
-			"posix": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/deals/api/list",
-				"/idm/login",
-				"/ui",
-				"/ui/index.html",
-				"/.hidden/x",
-				"/api/.dot",
-				"/Api/Case",
-				"/a.js",
-				"/a.ts",
-				"/b/c.js",
-				"src/x.js",
-				"src/deep/y.js",
-				"README.md",
-				"/x/foo.min.js",
-				"a/b/c",
-				"./",
-				"/"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": [
-			"/api/**",
-			"/dms/**"
-		],
-		"options": {
-			"nocase": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/api/a",
-				"/api/b",
-				"/api/a/b/c",
-				"/Api/Case",
-				"/dms",
-				"/dms/files/x.pdf"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": [
-			"/api/**",
-			"/dms/**"
-		],
-		"options": {
-			"nonull": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/api/a",
-				"/api/b",
-				"/api/a/b/c",
-				"/dms",
-				"/dms/files/x.pdf"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": [
-			"/api/**",
-			"/dms/**"
-		],
-		"options": {
-			"nobrace": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/api/a",
-				"/api/b",
-				"/api/a/b/c",
-				"/dms",
-				"/dms/files/x.pdf"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": [
-			"/api/**",
-			"/dms/**",
-			"!/dms/files/**"
-		],
-		"options": null,
-		"expected": {
-			"ok": true,
-			"v": [
-				"/api/a",
-				"/api/b",
-				"/api/a/b/c",
-				"/dms"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": [
-			"/api/**",
-			"/dms/**",
-			"!/dms/files/**"
-		],
-		"options": {
-			"matchBase": true
-		},
-		"expected": {
-			"ok": true,
-			"v": []
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": [
-			"/api/**",
-			"/dms/**",
-			"!/dms/files/**"
-		],
-		"options": {
-			"failglob": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/api/a",
-				"/api/b",
-				"/api/a/b/c",
-				"/dms"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": [
-			"/api/**",
-			"/dms/**",
-			"!/dms/files/**"
-		],
-		"options": {
-			"strictBrackets": false
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/api/a",
-				"/api/b",
-				"/api/a/b/c",
 				"/dms"
 			]
 		}
@@ -4658,7 +1873,7 @@
 			"!**/*.min.js"
 		],
 		"options": {
-			"dot": true
+			"windows": false
 		},
 		"expected": {
 			"ok": true,
@@ -4701,95 +1916,8 @@
 			"!**/*.min.js"
 		],
 		"options": {
-			"ignore": [
-				"**/a"
-			]
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/a.js",
-				"/b/c.js",
-				"src/x.js",
-				"src/deep/y.js"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": [
-			"**/*.js",
-			"!**/*.min.js"
-		],
-		"options": {
-			"windows": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/a.js",
-				"/b/c.js",
-				"src/x.js",
-				"src/deep/y.js"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": [
-			"**/*.js",
-			"!**/*.min.js"
-		],
-		"options": {
-			"literalBrackets": true
+			"noext": true,
+			"windows": false
 		},
 		"expected": {
 			"ok": true,
@@ -4832,86 +1960,8 @@
 			"/ui/**"
 		],
 		"options": {
-			"basename": true
-		},
-		"expected": {
-			"ok": true,
-			"v": []
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": [
-			"!/ui",
-			"/ui/**"
-		],
-		"options": {
-			"nullglob": true
-		},
-		"expected": {
-			"ok": true,
-			"v": [
-				"/ui",
-				"/ui/index.html"
-			]
-		}
-	},
-	{
-		"list": [
-			"/api/a",
-			"/api/b",
-			"/api/a/b/c",
-			"/dms",
-			"/dms/files/x.pdf",
-			"/deals/api/list",
-			"/idm/login",
-			"/ui",
-			"/ui/index.html",
-			"/.hidden/x",
-			"/api/.dot",
-			"/Api/Case",
-			"/a.js",
-			"/a.ts",
-			"/b/c.js",
-			"src/x.js",
-			"src/deep/y.js",
-			"README.md",
-			"/x/foo.min.js",
-			"a\\b\\c",
-			"",
-			"./",
-			"/"
-		],
-		"patterns": [
-			"!/ui",
-			"/ui/**"
-		],
-		"options": {
-			"noext": true
+			"nullglob": true,
+			"windows": false
 		},
 		"expected": {
 			"ok": true,
@@ -4948,10 +1998,4122 @@
 			"/"
 		],
 		"patterns": "+(api|dms)",
-		"options": {},
+		"options": {
+			"basename": true,
+			"windows": false
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/dms"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "+(api|dms)",
+		"options": {
+			"literalBrackets": true,
+			"windows": false
+		},
 		"expected": {
 			"ok": true,
 			"v": []
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "@(api|dms)",
+		"options": {
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": []
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/@(api|dms)/**",
+		"options": {
+			"ignore": [
+				"**/a"
+			],
+			"windows": false
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/b",
+				"/api/a/b/c",
+				"/dms",
+				"/dms/files/x.pdf"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/?(api)/**",
+		"options": {
+			"dot": true,
+			"windows": false
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a",
+				"/api/b",
+				"/api/a/b/c",
+				"/api/.dot",
+				"/"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/?(api)/**",
+		"options": {
+			"strictBrackets": false,
+			"windows": false
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a",
+				"/api/b",
+				"/api/a/b/c",
+				"/"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/api/[ab]",
+		"options": {
+			"failglob": true,
+			"windows": false
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a",
+				"/api/b"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/api/[!a]",
+		"options": {
+			"matchBase": true,
+			"windows": false
+		},
+		"expected": {
+			"ok": true,
+			"v": []
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/[a-z]*/**",
+		"options": {
+			"windows": false
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a",
+				"/api/b",
+				"/api/a/b/c",
+				"/dms/files/x.pdf",
+				"/deals/api/list",
+				"/idm/login",
+				"/ui/index.html",
+				"/b/c.js",
+				"/x/foo.min.js"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/[a-z]*/**",
+		"options": {
+			"nobrace": true,
+			"windows": false
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a",
+				"/api/b",
+				"/api/a/b/c",
+				"/dms/files/x.pdf",
+				"/deals/api/list",
+				"/idm/login",
+				"/ui/index.html",
+				"/b/c.js",
+				"/x/foo.min.js"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/api/{1..3}",
+		"options": {
+			"nonull": true,
+			"windows": false
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/{1..3}"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/{x,y}{1,2}",
+		"options": {
+			"nocase": true,
+			"windows": false
+		},
+		"expected": {
+			"ok": true,
+			"v": []
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/{x,y}{1,2}",
+		"options": {
+			"posix": true,
+			"windows": false
+		},
+		"expected": {
+			"ok": true,
+			"v": []
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/a?",
+		"options": {
+			"nonull": true,
+			"unescape": true,
+			"windows": false
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/a?"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "src/*(x|y)*.js",
+		"options": {
+			"contains": true,
+			"windows": false
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"src/x.js"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "!(/api)/**",
+		"options": {
+			"windows": false
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a",
+				"/api/b",
+				"/api/a/b/c",
+				"/dms",
+				"/dms/files/x.pdf",
+				"/deals/api/list",
+				"/idm/login",
+				"/ui",
+				"/ui/index.html",
+				"/Api/Case",
+				"/a.js",
+				"/a.ts",
+				"/b/c.js",
+				"src/x.js",
+				"src/deep/y.js",
+				"README.md",
+				"/x/foo.min.js",
+				"a\\b\\c",
+				"/"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "!(/api)/**",
+		"options": {
+			"noext": true,
+			"windows": false
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/dms",
+				"/dms/files/x.pdf",
+				"/deals/api/list",
+				"/idm/login",
+				"/ui",
+				"/ui/index.html",
+				"/.hidden/x",
+				"/api/.dot",
+				"/Api/Case",
+				"/a.js",
+				"/a.ts",
+				"/b/c.js",
+				"src/x.js",
+				"src/deep/y.js",
+				"README.md",
+				"/x/foo.min.js",
+				"a\\b\\c",
+				"./",
+				"/"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/api/*(a|b)",
+		"options": {
+			"nullglob": true,
+			"windows": false
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a",
+				"/api/b"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/api/\\*",
+		"options": {
+			"basename": true,
+			"windows": false
+		},
+		"expected": {
+			"ok": true,
+			"v": []
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/api/\\*",
+		"options": {
+			"literalBrackets": true,
+			"windows": false
+		},
+		"expected": {
+			"ok": true,
+			"v": []
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/[[:alpha:]]*/**",
+		"options": {
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a",
+				"/api/b",
+				"/api/a/b/c",
+				"/dms/files/x.pdf",
+				"/deals/api/list",
+				"/idm/login",
+				"/ui/index.html",
+				"/Api/Case",
+				"/b/c.js",
+				"/x/foo.min.js"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/api/a(b",
+		"options": {
+			"ignore": [
+				"**/a"
+			],
+			"windows": false
+		},
+		"expected": {
+			"ok": true,
+			"v": []
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "**/.*",
+		"options": {
+			"dot": true,
+			"windows": false
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/.dot",
+				"./"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "**/.*",
+		"options": {
+			"strictBrackets": false,
+			"windows": false
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/.dot",
+				"./"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/.hidden/**",
+		"options": {
+			"failglob": true,
+			"windows": false
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/.hidden/x"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/Api/*",
+		"options": {
+			"matchBase": true,
+			"windows": false
+		},
+		"expected": {
+			"ok": true,
+			"v": []
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "\\!/api/**",
+		"options": {
+			"windows": false
+		},
+		"expected": {
+			"ok": true,
+			"v": []
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "\\!/api/**",
+		"options": {
+			"nobrace": true,
+			"windows": false
+		},
+		"expected": {
+			"ok": true,
+			"v": []
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/api/**",
+		"options": {
+			"nonull": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a",
+				"/api/b",
+				"/api/a/b/c"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/api/*",
+		"options": {
+			"nocase": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a",
+				"/api/b",
+				"/Api/Case"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/api/*",
+		"options": {
+			"posix": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a",
+				"/api/b"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/dms",
+		"options": {
+			"nonull": true,
+			"unescape": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/dms"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/dms/**",
+		"options": {
+			"contains": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/dms",
+				"/dms/files/x.pdf"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/{api,dms}/**",
+		"options": {
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a",
+				"/api/b",
+				"/api/a/b/c",
+				"/dms",
+				"/dms/files/x.pdf"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/{api,dms}/**",
+		"options": {
+			"noext": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a",
+				"/api/b",
+				"/api/a/b/c",
+				"/dms",
+				"/dms/files/x.pdf"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/{a,b,c}",
+		"options": {
+			"nullglob": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/{a,b,c}"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/api/{a,b}",
+		"options": {
+			"basename": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": []
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/api/{a,b}",
+		"options": {
+			"literalBrackets": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a",
+				"/api/b"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/{api,deals/api}/**",
+		"options": {
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a",
+				"/api/b",
+				"/api/a/b/c",
+				"/deals/api/list"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "**/*.js",
+		"options": {
+			"ignore": [
+				"**/a"
+			],
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/a.js",
+				"/b/c.js",
+				"src/x.js",
+				"src/deep/y.js",
+				"/x/foo.min.js"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "*.js",
+		"options": {
+			"dot": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": []
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "*.js",
+		"options": {
+			"strictBrackets": false,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": []
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "**/*.{js,ts}",
+		"options": {
+			"failglob": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/a.js",
+				"/a.ts",
+				"/b/c.js",
+				"src/x.js",
+				"src/deep/y.js",
+				"/x/foo.min.js"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/*.js",
+		"options": {
+			"matchBase": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": []
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "src/**",
+		"options": {
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"src/x.js",
+				"src/deep/y.js"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "src/**",
+		"options": {
+			"nobrace": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"src/x.js",
+				"src/deep/y.js"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "src/**/*.js",
+		"options": {
+			"nonull": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"src/x.js",
+				"src/deep/y.js"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/api/**/c",
+		"options": {
+			"nocase": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a/b/c"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/api/**/c",
+		"options": {
+			"posix": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a/b/c"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/idm/*",
+		"options": {
+			"nonull": true,
+			"unescape": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/idm/login"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/ui/**",
+		"options": {
+			"contains": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/ui",
+				"/ui/index.html"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/**",
+		"options": {
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a",
+				"/api/b",
+				"/api/a/b/c",
+				"/dms",
+				"/dms/files/x.pdf",
+				"/deals/api/list",
+				"/idm/login",
+				"/ui",
+				"/ui/index.html",
+				"/Api/Case",
+				"/a.js",
+				"/a.ts",
+				"/b/c.js",
+				"/x/foo.min.js",
+				"/"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/**",
+		"options": {
+			"noext": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a",
+				"/api/b",
+				"/api/a/b/c",
+				"/dms",
+				"/dms/files/x.pdf",
+				"/deals/api/list",
+				"/idm/login",
+				"/ui",
+				"/ui/index.html",
+				"/Api/Case",
+				"/a.js",
+				"/a.ts",
+				"/b/c.js",
+				"/x/foo.min.js",
+				"/"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "**",
+		"options": {
+			"nullglob": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a",
+				"/api/b",
+				"/api/a/b/c",
+				"/dms",
+				"/dms/files/x.pdf",
+				"/deals/api/list",
+				"/idm/login",
+				"/ui",
+				"/ui/index.html",
+				"/Api/Case",
+				"/a.js",
+				"/a.ts",
+				"/b/c.js",
+				"src/x.js",
+				"src/deep/y.js",
+				"README.md",
+				"/x/foo.min.js",
+				"a/b/c",
+				"/"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "*",
+		"options": {
+			"basename": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a",
+				"/api/b",
+				"/api/a/b/c",
+				"/dms",
+				"/dms/files/x.pdf",
+				"/deals/api/list",
+				"/idm/login",
+				"/ui",
+				"/ui/index.html",
+				"/.hidden/x",
+				"/Api/Case",
+				"/a.js",
+				"/a.ts",
+				"/b/c.js",
+				"src/x.js",
+				"src/deep/y.js",
+				"README.md",
+				"/x/foo.min.js",
+				"a/b/c"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "*",
+		"options": {
+			"literalBrackets": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"README.md",
+				"/"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "",
+		"options": {
+			"windows": true
+		},
+		"expected": {
+			"ok": false,
+			"err": "Expected pattern to be a non-empty string"
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "./",
+		"options": {
+			"ignore": [
+				"**/a"
+			],
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"./"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/",
+		"options": {
+			"dot": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/",
+		"options": {
+			"strictBrackets": false,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "!/api/**",
+		"options": {
+			"failglob": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/dms",
+				"/dms/files/x.pdf",
+				"/deals/api/list",
+				"/idm/login",
+				"/ui",
+				"/ui/index.html",
+				"/.hidden/x",
+				"/api/.dot",
+				"/Api/Case",
+				"/a.js",
+				"/a.ts",
+				"/b/c.js",
+				"src/x.js",
+				"src/deep/y.js",
+				"README.md",
+				"/x/foo.min.js",
+				"a/b/c",
+				"./",
+				"/"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "!/dms",
+		"options": {
+			"matchBase": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a",
+				"/api/b",
+				"/api/a/b/c",
+				"/dms",
+				"/dms/files/x.pdf",
+				"/deals/api/list",
+				"/idm/login",
+				"/ui",
+				"/ui/index.html",
+				"/.hidden/x",
+				"/api/.dot",
+				"/Api/Case",
+				"/a.js",
+				"/a.ts",
+				"/b/c.js",
+				"src/x.js",
+				"src/deep/y.js",
+				"README.md",
+				"/x/foo.min.js",
+				"a/b/c",
+				"./",
+				"/"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "!**/*.js",
+		"options": {
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a",
+				"/api/b",
+				"/api/a/b/c",
+				"/dms",
+				"/dms/files/x.pdf",
+				"/deals/api/list",
+				"/idm/login",
+				"/ui",
+				"/ui/index.html",
+				"/.hidden/x",
+				"/api/.dot",
+				"/Api/Case",
+				"/a.ts",
+				"README.md",
+				"a/b/c",
+				"./",
+				"/"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "!**/*.js",
+		"options": {
+			"nobrace": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a",
+				"/api/b",
+				"/api/a/b/c",
+				"/dms",
+				"/dms/files/x.pdf",
+				"/deals/api/list",
+				"/idm/login",
+				"/ui",
+				"/ui/index.html",
+				"/.hidden/x",
+				"/api/.dot",
+				"/Api/Case",
+				"/a.ts",
+				"README.md",
+				"a/b/c",
+				"./",
+				"/"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": [
+			"/api/**",
+			"!/api/b"
+		],
+		"options": {
+			"nonull": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a",
+				"/api/a/b/c"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": [
+			"/api/**",
+			"!/api/a/**"
+		],
+		"options": {
+			"nocase": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/b",
+				"/Api/Case"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": [
+			"/api/**",
+			"!/api/a/**"
+		],
+		"options": {
+			"posix": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/b"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": [
+			"!/api/**",
+			"!/dms/**"
+		],
+		"options": {
+			"nonull": true,
+			"unescape": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/deals/api/list",
+				"/idm/login",
+				"/ui",
+				"/ui/index.html",
+				"/.hidden/x",
+				"/api/.dot",
+				"/Api/Case",
+				"/a.js",
+				"/a.ts",
+				"/b/c.js",
+				"src/x.js",
+				"src/deep/y.js",
+				"README.md",
+				"/x/foo.min.js",
+				"a/b/c",
+				"./",
+				"/"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": [
+			"/api/**",
+			"/dms/**"
+		],
+		"options": {
+			"contains": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a",
+				"/api/b",
+				"/api/a/b/c",
+				"/deals/api/list",
+				"/dms",
+				"/dms/files/x.pdf"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": [
+			"/api/**",
+			"/dms/**",
+			"!/dms/files/**"
+		],
+		"options": {
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a",
+				"/api/b",
+				"/api/a/b/c",
+				"/dms"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": [
+			"/api/**",
+			"/dms/**",
+			"!/dms/files/**"
+		],
+		"options": {
+			"noext": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a",
+				"/api/b",
+				"/api/a/b/c",
+				"/dms"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": [
+			"**/*.js",
+			"!**/*.min.js"
+		],
+		"options": {
+			"nullglob": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/a.js",
+				"/b/c.js",
+				"src/x.js",
+				"src/deep/y.js"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": [
+			"!/ui",
+			"/ui/**"
+		],
+		"options": {
+			"basename": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": []
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": [
+			"!/ui",
+			"/ui/**"
+		],
+		"options": {
+			"literalBrackets": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/ui",
+				"/ui/index.html"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "+(api|dms)",
+		"options": {
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": []
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "@(api|dms)",
+		"options": {
+			"ignore": [
+				"**/a"
+			],
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": []
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/@(api|dms)/**",
+		"options": {
+			"dot": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a",
+				"/api/b",
+				"/api/a/b/c",
+				"/dms",
+				"/dms/files/x.pdf",
+				"/api/.dot"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/@(api|dms)/**",
+		"options": {
+			"strictBrackets": false,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a",
+				"/api/b",
+				"/api/a/b/c",
+				"/dms",
+				"/dms/files/x.pdf"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/?(api)/**",
+		"options": {
+			"failglob": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a",
+				"/api/b",
+				"/api/a/b/c",
+				"/"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/api/[ab]",
+		"options": {
+			"matchBase": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": []
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/api/[!a]",
+		"options": {
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/api/[!a]",
+		"options": {
+			"nobrace": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/[a-z]*/**",
+		"options": {
+			"nonull": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a",
+				"/api/b",
+				"/api/a/b/c",
+				"/dms/files/x.pdf",
+				"/deals/api/list",
+				"/idm/login",
+				"/ui/index.html",
+				"/b/c.js",
+				"/x/foo.min.js"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/api/{1..3}",
+		"options": {
+			"nocase": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": []
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/api/{1..3}",
+		"options": {
+			"posix": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": []
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/{x,y}{1,2}",
+		"options": {
+			"nonull": true,
+			"unescape": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/{x,y}{1,2}"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/a?",
+		"options": {
+			"contains": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a",
+				"/api/b",
+				"/api/a/b/c",
+				"/deals/api/list",
+				"/api/.dot",
+				"/a.js",
+				"/a.ts"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "src/*(x|y)*.js",
+		"options": {
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"src/x.js"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "src/*(x|y)*.js",
+		"options": {
+			"noext": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"src/x.js"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "!(/api)/**",
+		"options": {
+			"nullglob": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a",
+				"/api/b",
+				"/api/a/b/c",
+				"/dms",
+				"/dms/files/x.pdf",
+				"/deals/api/list",
+				"/idm/login",
+				"/ui",
+				"/ui/index.html",
+				"/Api/Case",
+				"/a.js",
+				"/a.ts",
+				"/b/c.js",
+				"src/x.js",
+				"src/deep/y.js",
+				"README.md",
+				"/x/foo.min.js",
+				"a/b/c",
+				"/"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/api/*(a|b)",
+		"options": {
+			"basename": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": []
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/api/*(a|b)",
+		"options": {
+			"literalBrackets": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/a",
+				"/api/b"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/api/\\*",
+		"options": {
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": []
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/[[:alpha:]]*/**",
+		"options": {
+			"ignore": [
+				"**/a"
+			],
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/b",
+				"/api/a/b/c",
+				"/dms/files/x.pdf",
+				"/deals/api/list",
+				"/idm/login",
+				"/ui/index.html",
+				"/Api/Case",
+				"/b/c.js",
+				"/x/foo.min.js"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/api/a(b",
+		"options": {
+			"dot": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": []
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/api/a(b",
+		"options": {
+			"strictBrackets": false,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": []
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "**/.*",
+		"options": {
+			"failglob": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/api/.dot",
+				"./"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/.hidden/**",
+		"options": {
+			"matchBase": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": []
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/Api/*",
+		"options": {
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/Api/Case"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "/Api/*",
+		"options": {
+			"nobrace": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"/Api/Case"
+			]
+		}
+	},
+	{
+		"list": [
+			"/api/a",
+			"/api/b",
+			"/api/a/b/c",
+			"/dms",
+			"/dms/files/x.pdf",
+			"/deals/api/list",
+			"/idm/login",
+			"/ui",
+			"/ui/index.html",
+			"/.hidden/x",
+			"/api/.dot",
+			"/Api/Case",
+			"/a.js",
+			"/a.ts",
+			"/b/c.js",
+			"src/x.js",
+			"src/deep/y.js",
+			"README.md",
+			"/x/foo.min.js",
+			"a\\b\\c",
+			"",
+			"./",
+			"/"
+		],
+		"patterns": "\\!/api/**",
+		"options": {
+			"nonull": true,
+			"windows": true
+		},
+		"expected": {
+			"ok": true,
+			"v": [
+				"\\!/api/**"
+			]
 		}
 	}
 ]
